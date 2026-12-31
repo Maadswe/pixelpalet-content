@@ -106,8 +106,8 @@ def main():
         cells = decode(it['cells'], it['w'] * it['h'])
         # mal farve for farve (som i spillet), mørkeste farver sidst
         order = sorted(range(len(cells)), key=lambda i: (cells[i], i))
-        header = 'Nyt i Pixelpalet i dag'
-        sub = f"{it['title']['da']} · {idx + 1} af 3"
+        header = 'New in Pixelpalet today'
+        sub = f"{it['title']['en']} · {idx + 1} of 3"
         steps = int(FPS * 3.2)
         done = set()
         put(frame_for(it, cells, done, header, sub), int(FPS * 0.5))
@@ -116,7 +116,7 @@ def main():
             done.update(order[len(done):target])
             put(frame_for(it, cells, done, header, sub))
         put(frame_for(it, cells, set(range(len(cells))), header, sub), int(FPS * 0.9))
-    put(endcard(['Farvelæg efter tal', 'Gratis i App Store', 'Nye billeder hver man, ons og fre']), FPS * 2)
+    put(endcard(['Color by number', 'Free on the App Store', 'New pictures every Mon, Wed & Fri']), FPS * 2)
     ff.stdin.close()
     ff.wait()
     print('Skrev', out)

@@ -31,13 +31,15 @@ Billederne vises i appen fra deres udgivelsesdato (mandag, onsdag og fredag).
 - `git add drawings v1 && git commit -m "Uge N: <tema>" && git push`.
 - Tjek efter et par minutter, at `https://maadswe.github.io/pixelpalet-content/v1/feed.json` indeholder de nye id'er.
 
-## 5. Instagram (via Buffer)
-- For hver af de tre dage: `python3 tools/reel.py <dato> /tmp/<dato>.mp4`.
-- Lav en tekst på dansk (2–3 korte linjer + 6–10 hashtags), fx:
-  `Ugens vinterdyr er landet i Pixelpalet ❄️ Isbjørneunge, pingvin med hue og sæl på isflage. Hvilken maler du først?`
-  `#pixelpalet #farvelægeftertal #pixelart #malebog #farvelægning #hygge #kawaii #vinter`
-- Nævn ikke priser. Skriv "Gratis i App Store" højst én gang.
-- Planlæg opslaget som Instagram Reel i Buffer på udgivelsesdagen kl. 17.00 dansk tid.
+## 5. Instagram-filer
+- For hver af de tre dage: `python3 tools/reel.py <dato> instagram/<dato>.mp4`.
+- Skriv `instagram/<dato>.txt` med opslagets tekst på engelsk (kontoen @pixelpaletapp skriver på engelsk): 2–3 korte linjer + 8–12 hashtags. Eksempel:
+  `Three new winter friends just landed in Pixelpalet ❄️ Polar bear cub, penguin in a hat and a seal on an ice floe. Which one would you color first?`
+  `New pictures every Monday, Wednesday & Friday. Free on the App Store.`
+  `#pixelpalet #colorbynumber #pixelart #coloring #coloringapp #relaxing #cozy #kawaii #winter #cuteanimals`
+- Nævn ikke priser.
+- `git add instagram && git commit && git push` sammen med resten.
+- Selve opslagene laves af en anden planlagt opgave på Mac'en (man/ons/fre kl. 17), som henter filerne herfra.
 
 ## 6. Rapport
 - Skriv kort, hvad der blev lavet (tema, 9 titler, links), og læg kontaktarket ved.
