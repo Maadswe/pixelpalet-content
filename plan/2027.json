@@ -1,0 +1,1098 @@
+{
+ "year": 2027,
+ "schedule": "3 tegninger mandag, onsdag og fredag. De to første er gratis, den tredje er betalt.",
+ "weeks": [
+  {
+   "week": 1,
+   "monday": "2027-01-04",
+   "days": [
+    "2027-01-04",
+    "2027-01-06",
+    "2027-01-08"
+   ],
+   "theme": "Vinterdyr",
+   "ideas": [
+    "isbjørneunge",
+    "pingvin med hue",
+    "sæl på isflage",
+    "sneugle",
+    "polarræv",
+    "rensdyr i sne",
+    "sneharen",
+    "mejse på gren",
+    "hvalros"
+   ]
+  },
+  {
+   "week": 2,
+   "monday": "2027-01-11",
+   "days": [
+    "2027-01-11",
+    "2027-01-13",
+    "2027-01-15"
+   ],
+   "theme": "Hygge indenfor",
+   "ideas": [
+    "kop kakao",
+    "strikket sweater",
+    "kat i vindueskarm",
+    "stearinlys",
+    "bog og tæppe",
+    "tekande",
+    "sokker ved pejsen",
+    "hund i kurv",
+    "puslespil"
+   ]
+  },
+  {
+   "week": 3,
+   "monday": "2027-01-18",
+   "days": [
+    "2027-01-18",
+    "2027-01-20",
+    "2027-01-22"
+   ],
+   "theme": "Sne og vinterleg",
+   "ideas": [
+    "snemand",
+    "kælk",
+    "skøjter",
+    "sneengel",
+    "snebold-kamp",
+    "vanter",
+    "skihue",
+    "iglo",
+    "istapper"
+   ]
+  },
+  {
+   "week": 4,
+   "monday": "2027-01-25",
+   "days": [
+    "2027-01-25",
+    "2027-01-27",
+    "2027-01-29"
+   ],
+   "theme": "Nattehimmel",
+   "ideas": [
+    "måne med nathue",
+    "stjerneskud",
+    "ugle om natten",
+    "nordlys",
+    "raket",
+    "teleskop",
+    "sovende ræv",
+    "lanterne",
+    "stjernebillede"
+   ]
+  },
+  {
+   "week": 5,
+   "monday": "2027-02-01",
+   "days": [
+    "2027-02-01",
+    "2027-02-03",
+    "2027-02-05"
+   ],
+   "theme": "Fastelavn",
+   "ideas": [
+    "fastelavnsbolle",
+    "tønde",
+    "kat i tønden",
+    "kroner",
+    "udklædt bjørn",
+    "udklædt kanin",
+    "ris",
+    "fastelavnsris med fjer",
+    "maske"
+   ]
+  },
+  {
+   "week": 6,
+   "monday": "2027-02-08",
+   "days": [
+    "2027-02-08",
+    "2027-02-10",
+    "2027-02-12"
+   ],
+   "theme": "Hjerter og kærlighed",
+   "ideas": [
+    "hjerteballon",
+    "to bamser",
+    "brev med hjerte",
+    "rose",
+    "cupcake med hjerte",
+    "kat med hjerte",
+    "hjertekage",
+    "fugle på gren",
+    "chokoladeæske"
+   ]
+  },
+  {
+   "week": 7,
+   "monday": "2027-02-15",
+   "days": [
+    "2027-02-15",
+    "2027-02-17",
+    "2027-02-19"
+   ],
+   "theme": "Søde dyreunger",
+   "ideas": [
+    "kattekilling",
+    "hvalp",
+    "ællingen",
+    "føl",
+    "grisebarn",
+    "lam",
+    "kaninunge",
+    "bjørneunge",
+    "pandaunge"
+   ]
+  },
+  {
+   "week": 8,
+   "monday": "2027-02-22",
+   "days": [
+    "2027-02-22",
+    "2027-02-24",
+    "2027-02-26"
+   ],
+   "theme": "Under havet",
+   "ideas": [
+    "blæksprutte",
+    "søhest",
+    "klovnfisk",
+    "skildpadde",
+    "hval",
+    "krabbe",
+    "vandmand",
+    "søstjerne",
+    "koralrev"
+   ]
+  },
+  {
+   "week": 9,
+   "monday": "2027-03-01",
+   "days": [
+    "2027-03-01",
+    "2027-03-03",
+    "2027-03-05"
+   ],
+   "theme": "Første forårstegn",
+   "ideas": [
+    "vintergækker",
+    "erantis",
+    "knopper på gren",
+    "solsort",
+    "regnorm",
+    "krokus",
+    "spirer i potte",
+    "mariehøne",
+    "forårssol"
+   ]
+  },
+  {
+   "week": 10,
+   "monday": "2027-03-08",
+   "days": [
+    "2027-03-08",
+    "2027-03-10",
+    "2027-03-12"
+   ],
+   "theme": "Fugle",
+   "ideas": [
+    "rødhals",
+    "papegøje",
+    "flamingo",
+    "ugle",
+    "tukan",
+    "svane",
+    "spurv",
+    "pingvin",
+    "påfugl"
+   ]
+  },
+  {
+   "week": 11,
+   "monday": "2027-03-15",
+   "days": [
+    "2027-03-15",
+    "2027-03-17",
+    "2027-03-19"
+   ],
+   "theme": "Have og spirer",
+   "ideas": [
+    "vandkande",
+    "gulerod i jorden",
+    "fugleskræmsel",
+    "drivhus",
+    "trillebør",
+    "radiser",
+    "solsikkefrø",
+    "havehandsker",
+    "snegl"
+   ]
+  },
+  {
+   "week": 12,
+   "monday": "2027-03-22",
+   "days": [
+    "2027-03-22",
+    "2027-03-24",
+    "2027-03-26"
+   ],
+   "theme": "Påske",
+   "ideas": [
+    "påskeharen",
+    "påskeæg",
+    "kylling",
+    "påskeliljer",
+    "gækkebrev",
+    "påskekurv",
+    "æggejagt",
+    "lam på eng",
+    "chokoladeæg"
+   ]
+  },
+  {
+   "week": 13,
+   "monday": "2027-03-29",
+   "days": [
+    "2027-03-29",
+    "2027-03-31",
+    "2027-04-02"
+   ],
+   "theme": "Påskeæg og kyllinger",
+   "ideas": [
+    "mønstret æg",
+    "kylling i æg",
+    "høne på rede",
+    "malede æg",
+    "kylling med blomst",
+    "ægbæger",
+    "kurv med kyllinger",
+    "æg i græs",
+    "påskepynt"
+   ]
+  },
+  {
+   "week": 14,
+   "monday": "2027-04-05",
+   "days": [
+    "2027-04-05",
+    "2027-04-07",
+    "2027-04-09"
+   ],
+   "theme": "Regnvejr",
+   "ideas": [
+    "paraply",
+    "gummistøvler",
+    "vandpyt med and",
+    "regnbue",
+    "sky med regndråber",
+    "frø i regnvejr",
+    "regnfrakke",
+    "snegl i regn",
+    "regnbuefisk"
+   ]
+  },
+  {
+   "week": 15,
+   "monday": "2027-04-12",
+   "days": [
+    "2027-04-12",
+    "2027-04-14",
+    "2027-04-16"
+   ],
+   "theme": "Bondegården",
+   "ideas": [
+    "ko",
+    "gris",
+    "høne",
+    "traktor",
+    "hest",
+    "får",
+    "rød lade",
+    "hane",
+    "gedekid"
+   ]
+  },
+  {
+   "week": 16,
+   "monday": "2027-04-19",
+   "days": [
+    "2027-04-19",
+    "2027-04-21",
+    "2027-04-23"
+   ],
+   "theme": "Blomster",
+   "ideas": [
+    "tulipan",
+    "solsikke",
+    "rose",
+    "mælkebøtte",
+    "lavendel",
+    "blomsterkrans",
+    "blomsterpotte",
+    "kornblomst",
+    "valmue"
+   ]
+  },
+  {
+   "week": 17,
+   "monday": "2027-04-26",
+   "days": [
+    "2027-04-26",
+    "2027-04-28",
+    "2027-04-30"
+   ],
+   "theme": "Insekter og sommerfugle",
+   "ideas": [
+    "sommerfugl",
+    "bi",
+    "mariehøne",
+    "guldsmed",
+    "myre",
+    "larve",
+    "græshoppe",
+    "bille",
+    "ildflue"
+   ]
+  },
+  {
+   "week": 18,
+   "monday": "2027-05-03",
+   "days": [
+    "2027-05-03",
+    "2027-05-05",
+    "2027-05-07"
+   ],
+   "theme": "Mors dag",
+   "ideas": [
+    "blomster til mor",
+    "dyremor og unge",
+    "kort med hjerte",
+    "kage",
+    "morgenmad på sengen",
+    "and med ællinger",
+    "bjørnemor",
+    "hjertehalskæde",
+    "buket"
+   ]
+  },
+  {
+   "week": 19,
+   "monday": "2027-05-10",
+   "days": [
+    "2027-05-10",
+    "2027-05-12",
+    "2027-05-14"
+   ],
+   "theme": "Kager og bagværk",
+   "ideas": [
+    "cupcake",
+    "lagkage",
+    "donut",
+    "kanelsnegl",
+    "småkager",
+    "croissant",
+    "muffin",
+    "macarons",
+    "tærte"
+   ]
+  },
+  {
+   "week": 20,
+   "monday": "2027-05-17",
+   "days": [
+    "2027-05-17",
+    "2027-05-19",
+    "2027-05-21"
+   ],
+   "theme": "Køretøjer",
+   "ideas": [
+    "bus",
+    "brandbil",
+    "tog",
+    "sejlbåd",
+    "cykel",
+    "luftballon",
+    "helikopter",
+    "traktor",
+    "ambulance"
+   ]
+  },
+  {
+   "week": 21,
+   "monday": "2027-05-24",
+   "days": [
+    "2027-05-24",
+    "2027-05-26",
+    "2027-05-28"
+   ],
+   "theme": "Dinosaurer",
+   "ideas": [
+    "T-rex-unge",
+    "langhals",
+    "triceratops",
+    "dinoæg",
+    "stegosaurus",
+    "pterodactyl",
+    "dino med is",
+    "dino-familie",
+    "vulkan"
+   ]
+  },
+  {
+   "week": 22,
+   "monday": "2027-05-31",
+   "days": [
+    "2027-05-31",
+    "2027-06-02",
+    "2027-06-04"
+   ],
+   "theme": "Fars dag",
+   "ideas": [
+    "far og unge",
+    "værktøjskasse",
+    "slips",
+    "grill",
+    "fiskestang",
+    "bamse med slips",
+    "kaffekop",
+    "fodbold",
+    "bjørnefar"
+   ]
+  },
+  {
+   "week": 23,
+   "monday": "2027-06-07",
+   "days": [
+    "2027-06-07",
+    "2027-06-09",
+    "2027-06-11"
+   ],
+   "theme": "Picnic",
+   "ideas": [
+    "picnickurv",
+    "sandwich",
+    "jordbær",
+    "limonade",
+    "tæppe på græs",
+    "myrer",
+    "drage",
+    "vandmelon",
+    "frugtsalat"
+   ]
+  },
+  {
+   "week": 24,
+   "monday": "2027-06-14",
+   "days": [
+    "2027-06-14",
+    "2027-06-16",
+    "2027-06-18"
+   ],
+   "theme": "Strand og is",
+   "ideas": [
+    "isvaffel",
+    "spand og skovl",
+    "sandslot",
+    "strandbold",
+    "solbriller",
+    "parasol",
+    "krabbe på strand",
+    "badering",
+    "fyrtårn"
+   ]
+  },
+  {
+   "week": 25,
+   "monday": "2027-06-21",
+   "days": [
+    "2027-06-21",
+    "2027-06-23",
+    "2027-06-25"
+   ],
+   "theme": "Sankthans",
+   "ideas": [
+    "bål",
+    "heks på kost",
+    "sommeraften",
+    "midsommerkrans",
+    "pølse på pind",
+    "sø ved solnedgang",
+    "sommerfugle i aftensol",
+    "myg",
+    "lyngbakke"
+   ]
+  },
+  {
+   "week": 26,
+   "monday": "2027-06-28",
+   "days": [
+    "2027-06-28",
+    "2027-06-30",
+    "2027-07-02"
+   ],
+   "theme": "Sommerferie",
+   "ideas": [
+    "kuffert",
+    "fly",
+    "telt",
+    "campingvogn",
+    "postkort",
+    "kort og kompas",
+    "togrejse",
+    "hængekøje",
+    "solhat"
+   ]
+  },
+  {
+   "week": 27,
+   "monday": "2027-07-05",
+   "days": [
+    "2027-07-05",
+    "2027-07-07",
+    "2027-07-09"
+   ],
+   "theme": "Under vandet",
+   "ideas": [
+    "dykker",
+    "ubåd",
+    "skattekiste",
+    "tang",
+    "pufferfisk",
+    "rokke",
+    "hajunge",
+    "delfin",
+    "muslinger"
+   ]
+  },
+  {
+   "week": 28,
+   "monday": "2027-07-12",
+   "days": [
+    "2027-07-12",
+    "2027-07-14",
+    "2027-07-16"
+   ],
+   "theme": "Camping",
+   "ideas": [
+    "telt",
+    "bål med skumfiduser",
+    "lommelygte",
+    "ugle i træ",
+    "kano",
+    "sovepose",
+    "egern",
+    "skovsø",
+    "stjernehimmel"
+   ]
+  },
+  {
+   "week": 29,
+   "monday": "2027-07-19",
+   "days": [
+    "2027-07-19",
+    "2027-07-21",
+    "2027-07-23"
+   ],
+   "theme": "Tropisk frugt",
+   "ideas": [
+    "ananas",
+    "banan",
+    "mango",
+    "kokosnød",
+    "papaya",
+    "passionsfrugt",
+    "dragefrugt",
+    "kiwi",
+    "frugtcocktail"
+   ]
+  },
+  {
+   "week": 30,
+   "monday": "2027-07-26",
+   "days": [
+    "2027-07-26",
+    "2027-07-28",
+    "2027-07-30"
+   ],
+   "theme": "Jungle",
+   "ideas": [
+    "abe",
+    "tiger",
+    "papegøje",
+    "elefant",
+    "dovendyr",
+    "frø",
+    "slange",
+    "flodhest",
+    "giraf"
+   ]
+  },
+  {
+   "week": 31,
+   "monday": "2027-08-02",
+   "days": [
+    "2027-08-02",
+    "2027-08-04",
+    "2027-08-06"
+   ],
+   "theme": "Rummet",
+   "ideas": [
+    "astronaut",
+    "planet med ringe",
+    "raket",
+    "rumvæsen",
+    "UFO",
+    "måne",
+    "komet",
+    "satellit",
+    "rumhund"
+   ]
+  },
+  {
+   "week": 32,
+   "monday": "2027-08-09",
+   "days": [
+    "2027-08-09",
+    "2027-08-11",
+    "2027-08-13"
+   ],
+   "theme": "Skolestart",
+   "ideas": [
+    "skoletaske",
+    "blyanter",
+    "madpakke",
+    "tavle",
+    "lineal",
+    "bog",
+    "globus",
+    "viskelæder",
+    "skolebus"
+   ]
+  },
+  {
+   "week": 33,
+   "monday": "2027-08-16",
+   "days": [
+    "2027-08-16",
+    "2027-08-18",
+    "2027-08-20"
+   ],
+   "theme": "Musik",
+   "ideas": [
+    "guitar",
+    "trommer",
+    "klaver",
+    "violin",
+    "trompet",
+    "noder",
+    "mikrofon",
+    "xylofon",
+    "harmonika"
+   ]
+  },
+  {
+   "week": 34,
+   "monday": "2027-08-23",
+   "days": [
+    "2027-08-23",
+    "2027-08-25",
+    "2027-08-27"
+   ],
+   "theme": "Sport og leg",
+   "ideas": [
+    "fodbold",
+    "basketball",
+    "rulleskøjter",
+    "gynge",
+    "hoppebold",
+    "tennisketsjer",
+    "svømmebriller",
+    "drage",
+    "hulahopring"
+   ]
+  },
+  {
+   "week": 35,
+   "monday": "2027-08-30",
+   "days": [
+    "2027-08-30",
+    "2027-09-01",
+    "2027-09-03"
+   ],
+   "theme": "Robotter",
+   "ideas": [
+    "venlig robot",
+    "robothund",
+    "robot med blomst",
+    "robot der bager",
+    "mini-robot",
+    "robot med hjerte",
+    "robotarm",
+    "robot på rulleskøjter",
+    "robotfamilie"
+   ]
+  },
+  {
+   "week": 36,
+   "monday": "2027-09-06",
+   "days": [
+    "2027-09-06",
+    "2027-09-08",
+    "2027-09-10"
+   ],
+   "theme": "Høst og æbler",
+   "ideas": [
+    "æbletræ",
+    "æblekurv",
+    "pære",
+    "græskar",
+    "majs",
+    "hø-balle",
+    "pindsvin med æble",
+    "solsikke",
+    "høstkurv"
+   ]
+  },
+  {
+   "week": 37,
+   "monday": "2027-09-13",
+   "days": [
+    "2027-09-13",
+    "2027-09-15",
+    "2027-09-17"
+   ],
+   "theme": "Svampe og skovbund",
+   "ideas": [
+    "fluesvamp",
+    "kantarel",
+    "snegl",
+    "mos",
+    "kogle",
+    "egern med nød",
+    "bregne",
+    "agern",
+    "musehus i svamp"
+   ]
+  },
+  {
+   "week": 38,
+   "monday": "2027-09-20",
+   "days": [
+    "2027-09-20",
+    "2027-09-22",
+    "2027-09-24"
+   ],
+   "theme": "Eventyr og slotte",
+   "ideas": [
+    "slot",
+    "drage",
+    "enhjørning",
+    "troldmand-hat",
+    "krone",
+    "tryllestav",
+    "fe",
+    "prins frø",
+    "skattekort"
+   ]
+  },
+  {
+   "week": 39,
+   "monday": "2027-09-27",
+   "days": [
+    "2027-09-27",
+    "2027-09-29",
+    "2027-10-01"
+   ],
+   "theme": "Natdyr",
+   "ideas": [
+    "ugle",
+    "flagermus",
+    "pindsvin",
+    "ræv i måneskin",
+    "grævling",
+    "natsværmer",
+    "mus med lanterne",
+    "kat på tag",
+    "stjerneugle"
+   ]
+  },
+  {
+   "week": 40,
+   "monday": "2027-10-04",
+   "days": [
+    "2027-10-04",
+    "2027-10-06",
+    "2027-10-08"
+   ],
+   "theme": "Efterårsblade",
+   "ideas": [
+    "ahornblad",
+    "bladbunke",
+    "rive",
+    "regnfrakke og blade",
+    "træ i efterårsfarver",
+    "drage i blæst",
+    "egern i blade",
+    "agern",
+    "paraply i blæst"
+   ]
+  },
+  {
+   "week": 41,
+   "monday": "2027-10-11",
+   "days": [
+    "2027-10-11",
+    "2027-10-13",
+    "2027-10-15"
+   ],
+   "theme": "Kæledyr",
+   "ideas": [
+    "guldfisk",
+    "hamster",
+    "kanin",
+    "undulat",
+    "marsvin",
+    "skildpadde",
+    "kat med garn",
+    "hund med bold",
+    "kat i kasse"
+   ]
+  },
+  {
+   "week": 42,
+   "monday": "2027-10-18",
+   "days": [
+    "2027-10-18",
+    "2027-10-20",
+    "2027-10-22"
+   ],
+   "theme": "Mad fra hele verden",
+   "ideas": [
+    "sushi",
+    "pizza",
+    "taco",
+    "dumplings",
+    "croissant",
+    "pasta",
+    "smørrebrød",
+    "curry",
+    "is i bæger"
+   ]
+  },
+  {
+   "week": 43,
+   "monday": "2027-10-25",
+   "days": [
+    "2027-10-25",
+    "2027-10-27",
+    "2027-10-29"
+   ],
+   "theme": "Halloween",
+   "ideas": [
+    "sødt spøgelse",
+    "græskarlygte",
+    "sort kat",
+    "flagermus",
+    "heksehat",
+    "slikpose",
+    "spindelvæv med edderkop",
+    "mumie-bamse",
+    "trylledrik"
+   ]
+  },
+  {
+   "week": 44,
+   "monday": "2027-11-01",
+   "days": [
+    "2027-11-01",
+    "2027-11-03",
+    "2027-11-05"
+   ],
+   "theme": "Hyggeligt efterår",
+   "ideas": [
+    "græskarsuppe",
+    "strikhue",
+    "te og bog",
+    "regn på ruden",
+    "bagte æbler",
+    "lanterne",
+    "sokker",
+    "kat på tæppe",
+    "kastanjer"
+   ]
+  },
+  {
+   "week": 45,
+   "monday": "2027-11-08",
+   "days": [
+    "2027-11-08",
+    "2027-11-10",
+    "2027-11-12"
+   ],
+   "theme": "Mandalaer",
+   "ideas": [
+    "blomstermandala",
+    "stjernemandala",
+    "hjertemandala",
+    "bølgemandala",
+    "solmandala",
+    "snefnugmandala",
+    "bladmandala",
+    "fuglemandala",
+    "regnbuemandala"
+   ]
+  },
+  {
+   "week": 46,
+   "monday": "2027-11-15",
+   "days": [
+    "2027-11-15",
+    "2027-11-17",
+    "2027-11-19"
+   ],
+   "theme": "Vinterklar",
+   "ideas": [
+    "vanter",
+    "halstørklæde",
+    "snestøvler",
+    "fuglefoder",
+    "pejs",
+    "termokande",
+    "vinterjakke",
+    "slæde",
+    "rensdyr"
+   ]
+  },
+  {
+   "week": 47,
+   "monday": "2027-11-22",
+   "days": [
+    "2027-11-22",
+    "2027-11-24",
+    "2027-11-26"
+   ],
+   "theme": "Julepynt",
+   "ideas": [
+    "julekugle",
+    "flettet hjerte",
+    "papirstjerne",
+    "kravlenisse",
+    "julestjerne",
+    "adventskrans",
+    "kalenderlys",
+    "juletræ",
+    "englepynt"
+   ]
+  },
+  {
+   "week": 48,
+   "monday": "2027-11-29",
+   "days": [
+    "2027-11-29",
+    "2027-12-01",
+    "2027-12-03"
+   ],
+   "theme": "Advent",
+   "ideas": [
+    "adventskrans",
+    "kalenderlys",
+    "julekort",
+    "gløgg",
+    "pebernødder",
+    "julemarked",
+    "kranse",
+    "julemusik",
+    "sne på tag"
+   ]
+  },
+  {
+   "week": 49,
+   "monday": "2027-12-06",
+   "days": [
+    "2027-12-06",
+    "2027-12-08",
+    "2027-12-10"
+   ],
+   "theme": "Nisser",
+   "ideas": [
+    "nisse med grød",
+    "nisse på loftet",
+    "nissepige",
+    "nisse med kat",
+    "nissehue",
+    "nisse i sne",
+    "nissebørn",
+    "nisse og mus",
+    "nisse med lanterne"
+   ]
+  },
+  {
+   "week": 50,
+   "monday": "2027-12-13",
+   "days": [
+    "2027-12-13",
+    "2027-12-15",
+    "2027-12-17"
+   ],
+   "theme": "Julebag",
+   "ideas": [
+    "honningkagehjerte",
+    "brunkager",
+    "vaniljekranse",
+    "konfekt",
+    "småkagedåse",
+    "peberkagehus",
+    "marcipangris",
+    "risalamande",
+    "julekage"
+   ]
+  },
+  {
+   "week": 51,
+   "monday": "2027-12-20",
+   "days": [
+    "2027-12-20",
+    "2027-12-22",
+    "2027-12-24"
+   ],
+   "theme": "Juleaften",
+   "ideas": [
+    "juletræ med gaver",
+    "julemand",
+    "rensdyr",
+    "julestrømpe",
+    "pakker",
+    "dans om træet",
+    "julehjerte",
+    "julestjerne",
+    "kat under træet"
+   ]
+  },
+  {
+   "week": 52,
+   "monday": "2027-12-27",
+   "days": [
+    "2027-12-27",
+    "2027-12-29",
+    "2027-12-31"
+   ],
+   "theme": "Nytår",
+   "ideas": [
+    "fyrværkeri",
+    "kransekage",
+    "festhat",
+    "ur ved midnat",
+    "konfetti",
+    "balloner",
+    "stjernekaster",
+    "champagnebrus",
+    "nytårskat"
+   ]
+  }
+ ]
+}
